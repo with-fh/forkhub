@@ -1,14 +1,7 @@
 "use client";
 import Link from "next/link";
 
-import { ModeToggle } from "./mode-toggle";
-
 export default function Header() {
-  const links = [
-    { to: "/", label: "Home" },
-    { to: "/todos", label: "Todos" },
-  ] as const;
-
   return (
     <div>
       <div className="flex flex-row items-center justify-between px-2 py-1">
@@ -17,17 +10,7 @@ export default function Header() {
             <img src="/icon.svg" alt="forkhub logo" className="size-6 rounded-md" />
             forkhub
           </Link>
-          {links.map(({ to, label }) => {
-            return (
-              <Link key={to} href={to}>
-                {label}
-              </Link>
-            );
-          })}
         </nav>
-        <div className="flex items-center gap-2">
-          <ModeToggle />
-        </div>
       </div>
       <hr />
     </div>
