@@ -11,6 +11,7 @@
     "@forkhub/api": "workspace:*",
     "@forkhub/env": "workspace:*",
     "@forkhub/ui": "workspace:*",
+    "@github/relative-time-element": "^5.5.0",
     "@orpc/client": "^1.14.6",
     "@orpc/server": "^1.14.6",
     "@orpc/tanstack-query": "^1.14.6",
@@ -20,20 +21,24 @@
     "dotenv": "^17.4.2",
     "evlog": "^2.22.0",
     "lucide-react": "^1.23.0",
+    "marked": "^18.4.1",
     "next": "^16.2.11",
     "next-themes": "^0.4.6",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
+    "sanitize-html": "^2.18.2",
     "sonner": "^2.0.7",
     "zod": "^4.4.3"
   },
   "devDependencies": {
     "@forkhub/config": "workspace:*",
+    "@opennextjs/cloudflare": "^1.20.20",
     "@tailwindcss/postcss": "^4.3.2",
     "@tanstack/react-query-devtools": "^5.101.2",
     "@types/node": "^20",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
+    "@types/sanitize-html": "^2.16.2",
     "tailwindcss": "^4.3.2",
     "typescript": "^6.0.3"
   }
